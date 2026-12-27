@@ -1,3 +1,5 @@
+<div align="center">
+
 # مختصر پتا
 
 A URL shortener written in Go using only the standard library. _Mukhtasar pata_ means "short address" in Urdu.
