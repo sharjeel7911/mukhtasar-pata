@@ -1,6 +1,6 @@
-# Mukhtasar Pata (مختصر پتا)
+# مختصر پتا
 
-A URL shortener written in Go using only the standard library. *Mukhtasar pata* means "short address" in Urdu.
+A URL shortener written in Go using only the standard library. _Mukhtasar pata_ means "short address" in Urdu.
 
 > Work in progress: links can be created and managed, but short URLs don't redirect yet.
 
@@ -18,13 +18,13 @@ The server starts on `http://localhost:8080`.
 
 ## API
 
-| Method | Path | Description |
-|--------|------|-------------|
-| GET | `/healthz` | Health check |
-| POST | `/api/links` | Create a short link |
-| GET | `/api/links` | List all links |
-| GET | `/api/links/{code}` | Get one link |
-| DELETE | `/api/links/{code}` | Delete a link |
+| Method | Path                | Description         |
+| ------ | ------------------- | ------------------- |
+| GET    | `/healthz`          | Health check        |
+| POST   | `/api/links`        | Create a short link |
+| GET    | `/api/links`        | List all links      |
+| GET    | `/api/links/{code}` | Get one link        |
+| DELETE | `/api/links/{code}` | Delete a link       |
 
 Create a link:
 
